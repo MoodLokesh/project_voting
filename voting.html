@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voting Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Voting Page</h1>
+
+    <!-- Voter Details -->
+    <div class="voter-card">
+        <h3>Voter Details</h3>
+        <p><strong>Name:</strong> <span id="voterName"></span></p>
+        <p><strong>Voter ID:</strong> <span id="voterId"></span></p>
+        <p><strong>Constituency:</strong> <span id="voterConstituency"></span></p>
+        <p class="verified">Status: Verified</p>
+    </div>
+
+    <!-- Voting Form -->
+    <form id="voteForm">
+        <h3>Select Candidate</h3>
+
+        <label><input type="radio" name="vote" required> Candidate A</label><br>
+        <label><input type="radio" name="vote"> Candidate B</label><br>
+        <label><input type="radio" name="vote"> Candidate C</label><br><br>
+
+        <button type="submit">Submit Vote</button>
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
